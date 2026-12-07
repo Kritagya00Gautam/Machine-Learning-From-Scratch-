@@ -100,7 +100,7 @@ deep learning library.
 | 16 | Pretraining | d2l: NLP pretraining; then BERT and GPT-2 (not in repo) |
 | 17 | Scale | GPT-3, then Scaling Laws for Neural Language Models |
 | 18 | Alignment and fine-tuning | InstructGPT, then LoRA |
-| 19 | Transformers in vision | The original ViT paper (not in repo), then Not All Images Are Worth 16x16 Words |
+| 19 | Transformers in vision | An Image Is Worth 16x16 Words (the original ViT paper), then Not All Images Are Worth 16x16 Words |
 
 Build: a small GPT trained from scratch on a text file, then fine-tune an
 open model with LoRA.
@@ -149,6 +149,7 @@ Morton & Mayers is not on this path and can be skipped.
 | Understanding Batch Normalization (2018) | [Training techniques/](Training%20techniques/) |
 | AlexNet (2012) | [computer vision/](computer%20vision/) |
 | ResNet (2016) | [computer vision/](computer%20vision/) |
+| An Image Is Worth 16x16 Words (Dosovitskiy et al., 2020) | [computer vision/](computer%20vision/) |
 | Not All Images Are Worth 16x16 Words (2021) | [computer vision/](computer%20vision/) |
 | Attention Is All You Need (2017) | [LLM/](LLM/) |
 | GPT-3: Language Models are Few-Shot Learners (2020) | [LLM/](LLM/) |
@@ -175,7 +176,6 @@ Morton & Mayers is not on this path and can be skipped.
 - Neural Machine Translation by Jointly Learning to Align and Translate (Bahdanau et al., 2014)
 - BERT (Devlin et al., 2018)
 - GPT-2: Language Models are Unsupervised Multitask Learners (Radford et al., 2019)
-- An Image Is Worth 16x16 Words (Dosovitskiy et al., 2020). This is the original ViT paper; the one in the repo is a follow-up with a similar title.
 
 ### AI security
 
